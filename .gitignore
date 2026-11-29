@@ -95,3 +95,6 @@ $RECYCLE.BIN/
 website/_site/
 # Temporary translation output prepared before replacing the complete site.
 website/.i18n-*/
+
+# Local REA target extraction & APKs
+target/
