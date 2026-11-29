@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Brawlbots - Unlocked Arena Edition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas"></canvas>
+
+    <!-- IN-GAME HUD -->
+    <div id="hud-overlay" class="hidden">
+      <div class="top-bar">
+        <!-- Player 1 Status -->
+        <div class="player-status" id="p1-status">
+          <div class="player-header">
+            <span id="p1-name-display">PLAYER 1</span>
+            <span id="p1-hp-text">100 / 100</span>
+          </div>
+          <div class="health-bar-container">
+            <div id="p1-health-fill" class="health-fill" style="width: 100%;"></div>
+          </div>
+          <div id="p1-buffs" style="font-size: 0.7rem; color: #00f0ff;"></div>
+        </div>
+
+        <!-- Center Turn Timer -->
+        <div class="turn-timer-container">
+          <div class="timer-box" id="turn-timer">16</div>
+          <div class="phase-label" id="phase-label">PLANNING PHASE</div>
+        </div>
+
+        <!-- Player 2 / AI Status -->
+        <div class="player-status" id="p2-status" style="align-items: flex-end;">
+          <div class="player-header" style="width: 100%;">
+            <span id="p2-hp-text">100 / 100</span>
+            <span id="p2-name-display">AI OPPONENT</span>
+          </div>
+          <div class="health-bar-container">
+            <div id="p2-health-fill" class="health-fill enemy" style="width: 100%;"></div>
+          </div>
+          <div id="p2-buffs" style="font-size: 0.7rem; color: #ff0055;"></div>
+        </div>
+      </div>
+
+      <!-- Mobile Touch Controls -->
+      <div class="mobile-controls">
+        <div class="dpad">
+          <div class="ctrl-btn" id="btn-left">◀</div>
+          <div class="ctrl-btn" id="btn-right">▶</div>
+          <div class="ctrl-btn" id="btn-jump">▲</div>
+        </div>
+        <div class="action-buttons">
+          <div class="ctrl-btn" id="btn-shield" style="font-size: 1rem; border-color: #00ffaa;">🛡️</div>
+          <div class="fire-btn" id="btn-fire">READY</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LOBBY SCREEN -->
+    <div id="lobby-screen" class="overlay-screen">
+      <h1 class="title">BRAWLBOTS</h1>
+      <div class="subtitle">TACTICAL TANK ARENA • UNLOCKED MOD EDITION</div>
+
+      <div class="lobby-content">
+        <!-- Bot Roster (All Unlocked) -->
+        <div class="lobby-panel">
+          <div class="panel-header">
+            <span>SELECT YOUR BOT</span>
+            <span class="badge-unlocked">ALL 10 BOTS UNLOCKED</span>
+          </div>
+          <div class="bot-grid" id="bot-grid">
+            <!-- Injected by JavaScript -->
+          </div>
+        </div>
+
+        <!-- Map Selection & Match Config -->
+        <div class="lobby-panel">
+          <div class="panel-header">
+            <span>CHOOSE BATTLE ARENA</span>
+            <span style="color: #ff0077; font-size: 0.75rem; font-weight: bold;">CUSTOM MAP SELECT</span>
+          </div>
+          <div class="map-list" id="map-list">
+            <!-- Injected by JavaScript -->
+          </div>
+
+          <div style="margin-top: 16px;">
+            <div class="panel-header" style="font-size: 0.95rem; margin-bottom: 8px;">
+              <span>OPPONENT MODE</span>
+            </div>
+            <div style="display: flex; gap: 10px;">
+              <button class="btn btn-secondary" id="mode-ai" style="flex: 1; padding: 8px 12px; font-size: 0.85rem; border-color: #00f0ff;">VS AI BOT</button>
+              <button class="btn btn-secondary" id="mode-2p" style="flex: 1; padding: 8px 12px; font-size: 0.85rem;">PASS & PLAY 2P</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lobby-actions">
+        <button class="btn" id="btn-start-match">START BRAWL</button>
+      </div>
+    </div>
+
+    <!-- GAME OVER SCREEN -->
+    <div id="gameover-screen" class="overlay-screen hidden">
+      <h1 class="title" id="gameover-title">VICTORY</h1>
+      <div class="subtitle" id="gameover-subtitle">PLAYER 1 DOMINATED THE ARENA</div>
+      <div class="lobby-actions">
+        <button class="btn" id="btn-rematch">REMATCH</button>
+        <button class="btn btn-secondary" id="btn-to-lobby">RETURN TO LOBBY</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
