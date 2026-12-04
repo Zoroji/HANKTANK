@@ -1,0 +1,1517 @@
+{
+  "mapName": "The Sand Box",
+  "spawns": [
+    [48.7, 14.53, 30.6],
+    [-5.6, 13.74, 68.8],
+    [-44.9, 13.69, -105.7],
+    [-122.35, 13.81, -86.33],
+    [42.7, 22.41, -100.9],
+    [42.9, 13.75, -30.6],
+    [91.1, 39.6, 65.2],
+    [88.6, 39.7, 35.7],
+    [-125.1, 13.81, 12.1],
+    [-49.8, 13.81, 15.2],
+    [-64.5, 13.81, -44.2]
+  ],
+  "crates": [
+    [-136.4, 19.95, -101.0],
+    [-114.9, 13.52, -77.4],
+    [92.26, 39.35, 76.61],
+    [79.24, 39.35, -24.7],
+    [-71.8, 13.51, 0.1],
+    [0.5, 13.4, 59.2],
+    [-117.52, 13.66, -22.58],
+    [-44.8, 33.9, -23.7],
+    [-117.1, 7.94, 42.6],
+    [-47.4, 13.5, -69.4],
+    [-6.56, 22.4, -52.51],
+    [58.34, 39.41, 16.5],
+    [-24.9, 13.41, -29.6],
+    [16.67, 21.64, 23.9],
+    [24.3, 22.4, -102.6],
+    [-71.0, 22.17, 70.8],
+    [48.7, 13.92, 16.5]
+  ],
+  "nodes": [
+    {
+      "name": "picketFence (2)",
+      "mesh": "fenceRack2_70.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        -0.0, 4e-5, -644.37028, 0.0, -644.37028, 0.00184, -4e-5, 0.0, 0.00188,
+        644.37028, -0.0, 0.0, -303.20001, 7.00006, 95.0, 1.0
+      ]
+    },
+    {
+      "name": "lawnFlowersA",
+      "mesh": "lawnFlower.001_65.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        3.36549, -0.00919, -0.05234, 0.0, 0.05028, 1.62435, 2.9476, 0.0,
+        0.01722, -2.94801, 1.62428, 0.0, -39.987, 94.416, -154.85, 1.0
+      ]
+    },
+    {
+      "name": "picketFence",
+      "mesh": "fenceRack2_70.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        -0.0, 2e-5, -644.37024, 0.0, -644.3703, 0.00181, -6e-5, 0.0, 0.00186,
+        644.3703, -4e-5, 0.0, 65.6, 7.00006, 95.0, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesC (3)",
+      "mesh": "GrassBladesD_66.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -142.28173, -66.71116, 23.05208, 0.0, 36.95733, -31.89693, 135.79999,
+        0.0, -67.45162, 163.47206, 56.75317, 0.0, 126.87111, 91.86057, 63.86922,
+        1.0
+      ]
+    },
+    {
+      "name": "lawnGrounCastleWall3",
+      "mesh": "lawnGroundCastle3.003_81.obj",
+      "texture": "lawnWarsLego-graycastle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        8.35823, 0.0, 0.0, 0.0, 0.0, 8.35823, -0.0, 0.0, 0.0, 0.0, 8.35823, 0.0,
+        7.7, 16.07, -72.77, 1.0
+      ]
+    },
+    {
+      "name": "DinoIslandNewRock2 (1)",
+      "mesh": "LawnWarsRock_84.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        0.09009, 0.0, -0.13944, 0.0, 0.0, 0.16591, 0.0, 0.0, -0.04495, 0.0,
+        -0.02904, 0.0, -20.64519, 14.38, -69.45, 1.0
+      ]
+    },
+    {
+      "name": "picketFence (5)",
+      "mesh": "fenceRack2_70.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        644.37024, 0.0, 0.0, 0.0, 0.0, -9e-5, -644.37026, 0.0, 0.0, 644.37026,
+        -9e-5, 0.0, -272.86768, 7.00006, -442.11859, 1.0
+      ]
+    },
+    {
+      "name": "DinoIslandNewRock2 (7)",
+      "mesh": "LawnWarsRock_84.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        -0.13571, 0.0, 0.00424, 0.0, 0.0, 0.2147, 0.0, 0.0, 0.00271, -0.0,
+        0.08678, 0.0, -29.63, 17.91, 88.49, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft3",
+      "mesh": "LawnWarsGrassTuft2_91.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -0.39238, 0.0, 0.35916, 0.0, 0.0, 1.495, 0.0, 0.0, -0.20795, 0.0,
+        -0.22718, 0.0, 3.39, 13.31, 6.5, 1.0
+      ]
+    },
+    {
+      "name": "lawnCrayonRamp",
+      "mesh": "lawnCrayons_61.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        -10.14744, -5.31046, -8.38426, 0.0, -4.67816, 15.04184, -3.8653, 0.0,
+        9.21669, 0.0, -11.15494, 0.0, -88.14702, 10.83633, -58.63158, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesC (4)",
+      "mesh": "GrassBladesD_66.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -115.29706, -3.5486, 122.75733, 0.0, 166.88431, -11.1808, 156.41909,
+        0.0, 3.9357, 185.46227, 9.05772, 0.0, 89.06422, 73.54929, -125.89404,
+        1.0
+      ]
+    },
+    {
+      "name": "lawnFlower",
+      "mesh": "lawnFlower_93.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -2.16091, 15.54212, 354.05339, 0.0, 354.39391, 0.57838, 2.13757, 0.0,
+        -0.4841, 354.05957, -15.54538, 0.0, -114.8, 86.8, -154.60001, 1.0
+      ]
+    },
+    {
+      "name": "lawnFlower (3)",
+      "mesh": "lawnFlower_93.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        3.74001, 16.88712, -130.93113, 0.0, -131.93096, -4.21326, -4.312, 0.0,
+        -4.72831, 130.9168, 16.75018, 0.0, -14.0, 72.3, 110.6, 1.0
+      ]
+    },
+    {
+      "name": "sodaCanStripe",
+      "mesh": "sodaCanLarge_97.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        71.77047, -15.75782, -95.91363, 0.0, -63.81333, -97.5727, -31.72001,
+        0.0, -73.31842, 69.49816, -66.28086, 0.0, 142.39999, 99.7, 113.7, 1.0
+      ]
+    },
+    {
+      "name": "lawnLegoGuy2",
+      "mesh": "lawnlegoGuy.003_103.obj",
+      "texture": "lawnWarsLego-graycastle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        0.02457, -0.0, 0.09244, 0.0, -0.09244, 0.0, 0.02457, 0.0, -0.0,
+        -0.09565, -0.0, 0.0, -158.42818, 36.41403, -122.89577, 1.0
+      ]
+    },
+    {
+      "name": "ladyBugs (2)",
+      "mesh": "ladyBugs_69.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -188.50977, 38.65312, -178.78469, 0.0, -179.46396, -88.72169, 170.04444,
+        0.0, -35.36544, 244.18919, 90.0827, 0.0, -144.69167, 70.63406,
+        -18.21273, 1.0
+      ]
+    },
+    {
+      "name": "lawnLegoGuy",
+      "mesh": "lawnlegoGuy_80.obj",
+      "texture": "lawnWarsLego-graycastle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        3.11498, 0.39621, -8.05145, 0.0, 0.87488, 8.56405, 0.75992, 0.0,
+        8.01357, -1.089, 3.04673, 0.0, -164.04773, 36.29443, -116.49126, 1.0
+      ]
+    },
+    {
+      "name": "lawnSquareStones (8)",
+      "mesh": "lawnWallStones_58.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        0.07113, 0.83583, 5.12713, 0.0, 13.01406, -0.72412, -0.0625, 0.0,
+        0.28083, 5.11949, -0.83848, 0.0, -138.66, 26.20174, 40.41298, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft3 (2)",
+      "mesh": "LawnWarsGrassTuft2_91.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -0.25658, 0.0, 0.14238, 0.0, 0.0, 1.495, 0.0, 0.0, -0.48799, 0.0,
+        -0.87942, 0.0, 35.35, 13.2, 11.67, 1.0
+      ]
+    },
+    {
+      "name": "ladyBugs",
+      "mesh": "ladyBugs_69.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -5.81181, -4.00157, 178.72837, 0.0, 147.20871, 101.35789, 7.05616, 0.0,
+        -101.43687, 147.32339, -5e-5, 0.0, 45.88237, 70.63406, 116.29781, 1.0
+      ]
+    },
+    {
+      "name": "lawnGroundSIMPLEROCKS2",
+      "mesh": "lawnGroundPlaneSIMPLE.017_78.obj",
+      "texture": "lawnWarsTextureGroundFLAT.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0,
+        -35.1, 13.59889, -23.6, 1.0
+      ]
+    },
+    {
+      "name": "lawnSquareStones (4)",
+      "mesh": "Cylinder.001_57.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -1.00717, 0.0, 4.17794, 0.0, 0.0, 3.0425, 0.0, 0.0, -4.17794, 0.0,
+        -1.00717, 0.0, -31.16, 13.782, 8.16298, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft (7)",
+      "mesh": "LawnWarsGrassTuft_73.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -0.09275, 0.05871, 0.25109, 0.0, -0.05187, 0.60386, -0.16035, 0.0,
+        -0.40389, -0.06997, -0.13284, 0.0, 1.29, 14.21, 93.92001, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesF (3)",
+      "mesh": "GrassBladesF_102.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        3.29946, -114.35562, -157.2321, 0.0, -221.19396, -41.49715, 25.53936,
+        0.0, -48.5747, 178.42573, -130.78919, 0.0, 68.74871, 92.22498,
+        110.51289, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft (9)",
+      "mesh": "LawnWarsGrassTuft_73.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        0.12197, 0.13729, 0.36084, 0.0, -0.01974, 0.63765, -0.23593, 0.0,
+        -0.35662, 0.02942, 0.10935, 0.0, -84.67, 15.07, -94.96, 1.0
+      ]
+    },
+    {
+      "name": "lawnLegoTower2 (4)",
+      "mesh": "lawnLegoTower.003_64.obj",
+      "texture": "lawnWarsLego-graycastle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        6.82681, 0.0, 0.0, 0.0, 0.0, 6.82681, 0.0, 0.0, 0.0, 0.0, 6.82681, 0.0,
+        -195.41088, 24.57436, -115.37906, 1.0
+      ]
+    },
+    {
+      "name": "lawnGroundGameboy",
+      "mesh": "lawnGroundGameboy_89.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0,
+        -35.1, 13.59889, -23.6, 1.0
+      ]
+    },
+    {
+      "name": "raceCarRamp",
+      "mesh": "Cube.003_101.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        435.51149, 93.72769, 103.80874, 0.0, 118.37344, -159.89909, -352.24425,
+        0.0, -35.88865, 362.2388, -176.49661, 0.0, 110.3, 82.4, 109.6, 1.0
+      ]
+    },
+    {
+      "name": "lawnFlower (1)",
+      "mesh": "lawnFlower_93.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        17.69514, 51.78075, -261.01591, 0.0, -264.95427, 27.70404, -12.46619,
+        0.0, 24.69418, 260.14404, 53.28186, 0.0, 39.379, 84.74899, 109.96, 1.0
+      ]
+    },
+    {
+      "name": "lawnBuriedLegoTower",
+      "mesh": "lawnBuriedLegoTower_75.obj",
+      "texture": "lawnWarsLego-graycastle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, -0.0, 0.0, 0.0, 0.0, 8.6421, 0.0,
+        -35.1, 13.59889, -23.6, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesC (5)",
+      "mesh": "GrassBladesD_66.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -12.71673, 61.2332, -231.60604, 0.0, -320.82815, -41.72803, 6.58335,
+        0.0, -19.65646, 157.88567, 42.8219, 0.0, -47.40498, 62.89048,
+        -138.46597, 1.0
+      ]
+    },
+    {
+      "name": "lawnGroundPatch (3)",
+      "mesh": "lawnGroundPatch_86.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        -0.13318, 0.0, 1.1771, 0.0, 0.0009, 1.18461, 0.0001, 0.0, -1.1771,
+        0.00091, -0.13318, 0.0, -30.26, 11.38, 6.54692, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesC (6)",
+      "mesh": "GrassBladesD_66.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        7.42642, -16.39078, -239.22535, 0.0, -525.77579, -43.67973, -13.32924,
+        0.0, -21.93859, 269.92789, -19.17545, 0.0, 29.4842, 68.35653,
+        -150.94679, 1.0
+      ]
+    },
+    {
+      "name": "lawnSquareStones (6)",
+      "mesh": "lawnWallStones_58.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -1.75836, 0.84051, -4.8159, 0.0, -12.26429, -0.61123, 4.3712, 0.0,
+        0.05604, 5.12107, 0.87331, 0.0, 101.85812, 55.6745, 26.36857, 1.0
+      ]
+    },
+    {
+      "name": "lawnGroundPatch (4)",
+      "mesh": "lawnGroundPatch_86.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        -0.32382, 0.0, -0.66978, 0.0, 0.0, 0.74395, 0.0, 0.0, 0.66978, -0.0,
+        -0.32382, 0.0, 45.84, 20.78, -100.62502, 1.0
+      ]
+    },
+    {
+      "name": "lawnGrounCastleTowerA",
+      "mesh": "lawnGroundCastle2.004_83.obj",
+      "texture": "lawnWarsLego-graycastle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, -0.0, 0.0, 0.0, 0.0, 8.6421, 0.0,
+        -35.1, 13.42605, -23.6, 1.0
+      ]
+    },
+    {
+      "name": "lawnSquareStones (5)",
+      "mesh": "Cylinder.001_57.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -1.27956, 0.0, -5.03526, 0.0, 0.0, 1.75054, 0.0, 0.0, 5.03526, 0.0,
+        -1.27956, 0.0, 94.67786, 39.55, 61.44719, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft3 (1)",
+      "mesh": "LawnWarsGrassTuft2_91.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        0.20351, -0.08993, 0.09942, 0.0, 0.37322, 1.17659, 0.30028, 0.0,
+        -0.39747, -0.06627, 0.75366, 0.0, 59.0, 16.65, -50.51361, 1.0
+      ]
+    },
+    {
+      "name": "picketFence (1)",
+      "mesh": "fenceRack2_70.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        -0.0, 4e-5, -644.37028, 0.0, -644.37028, 0.00184, -4e-5, 0.0, 0.00188,
+        644.37028, -0.0, 0.0, -120.9, 7.00006, 95.0, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesE (2)",
+      "mesh": "GrassBladesE_79.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        254.45733, -154.26086, -56.01459, 0.0, -61.10502, 6.86302, -296.48193,
+        0.0, 152.31614, 260.45926, -25.36324, 0.0, -139.87243, 73.18488,
+        26.15342, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft3 (3)",
+      "mesh": "LawnWarsGrassTuft2_91.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        0.21958, -0.01587, 0.11322, 0.0, 0.03419, 0.73313, 0.03645, 0.0,
+        -0.23124, -0.01143, 0.44686, 0.0, -29.59, 13.2, 20.86, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesC (1)",
+      "mesh": "GrassBladesD_66.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -22.09475, 80.44595, -221.85541, 0.0, -287.95194, -34.12505, 16.30342,
+        0.0, -16.88775, 173.33228, 64.53306, 0.0, 63.82927, 71.36286,
+        -138.55707, 1.0
+      ]
+    },
+    {
+      "name": "lawnTree",
+      "mesh": "Tree3_74.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        48.40932, 0.0, 341.76768, 0.0, 0.0, 345.17908, 0.0, 0.0, -341.76768,
+        0.0, 48.40932, 0.0, -104.41839, -0.60001, 316.5033, 1.0
+      ]
+    },
+    {
+      "name": "lawnGrassWall3",
+      "mesh": "lawnGroundGrass.002_71.obj",
+      "texture": "lawnWarsGrass.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0,
+        -35.1, 13.59889, -23.6, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesC",
+      "mesh": "GrassBladesD_66.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        23.12695, 65.18274, -229.71488, 0.0, -385.1937, -34.76254, -48.6441,
+        0.0, -28.61992, 229.88258, 62.34897, 0.0, -1.78163, 61.20511,
+        -138.34754, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesF (4)",
+      "mesh": "GrassBladesF_102.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -89.93, -125.82273, -143.08976, 0.0, -208.88235, 2.80088, 128.81689,
+        0.0, -75.02376, 196.83876, -125.93426, 0.0, -30.91572, 70.54295,
+        102.58712, 1.0
+      ]
+    },
+    {
+      "name": "lawnPortcullis",
+      "mesh": "lawnWarsPortcullis_82.obj",
+      "texture": "lawnWarsTextureGroundFLAT.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0,
+        -35.1, 13.59889, -23.6, 1.0
+      ]
+    },
+    {
+      "name": "lawnSquareStones (2)",
+      "mesh": "Cylinder.001_57.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -2.64947, 0.0, -4.46894, 0.0, 0.0, 1.75054, 0.0, 0.0, 4.46894, 0.0,
+        -2.64947, 0.0, -46.86, 13.59, -69.43701, 1.0
+      ]
+    },
+    {
+      "name": "picketFence (4)",
+      "mesh": "fenceRack2_70.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        644.37024, 0.0, 0.0, 0.0, 0.0, -9e-5, -644.37026, 0.0, 0.0, 644.37026,
+        -9e-5, 0.0, -281.0, 7.00006, -260.0, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesF",
+      "mesh": "GrassBladesF_102.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        109.0905, -88.70588, -9.03751, 0.0, -13.51642, 0.04118, -163.55908, 0.0,
+        102.97821, 127.50636, -8.47795, 0.0, -144.42748, 63.61928, 52.2994, 1.0
+      ]
+    },
+    {
+      "name": "lawnCatFood",
+      "mesh": "lawnFoodCan_88.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        15.79269, 0.0, -13.50315, 0.0, 0.0, 8.92426, 0.0, 0.0, 13.23702, 0.0,
+        15.48144, 0.0, 16.575, 12.96, 23.787, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft (6)",
+      "mesh": "LawnWarsGrassTuft_73.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -0.22186, -0.04421, 0.06871, 0.0, -0.09591, 0.53134, 0.0322, 0.0,
+        -0.11027, 0.00161, -0.35502, 0.0, 80.92, 22.91, -81.68, 1.0
+      ]
+    },
+    {
+      "name": "lawnGroundTop",
+      "mesh": "lawnGroundPlaneTop_94.obj",
+      "texture": "lawnWarsTextureGroundFLAT.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0,
+        -35.1, 13.59889, -23.6, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesC (8)",
+      "mesh": "GrassBladesD_66.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -295.6106, 37.0654, -225.22537, 0.0, 285.58951, 37.55222, -368.65915,
+        0.0, 7.64368, 254.41027, 31.83596, 0.0, -217.94812, 93.64639,
+        -136.20094, 1.0
+      ]
+    },
+    {
+      "name": "lawnLegoWallTop",
+      "mesh": "lawnLegoWallTop.016_106.obj",
+      "texture": "lawnWarsLego-graycastle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        0.36883, -0.0, 0.32637, 0.0, 0.0, 0.4925, -0.0, 0.0, -0.28877, 0.0,
+        0.32635, 0.0, -160.03015, 55.45257, -105.50374, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesShort (1)",
+      "mesh": "GrassBladesA_99.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -48.85564, 1.1869, 252.49754, 0.0, 211.52179, 1.71805, 40.91921, 0.0,
+        -1.47366, 211.95636, -1.28144, 0.0, -124.10444, 61.43085, 92.27497, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesE (3)",
+      "mesh": "GrassBladesE_79.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -78.04576, -154.26084, 248.58595, 0.0, 287.5706, 6.86295, 94.54416, 0.0,
+        -53.80112, 260.45933, 144.73754, 0.0, -90.95172, 70.5, -130.8, 1.0
+      ]
+    },
+    {
+      "name": "lawnGroundBucket",
+      "mesh": "lawnGroundBucket_76.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0,
+        -35.1, 13.59889, -23.6, 1.0
+      ]
+    },
+    {
+      "name": "lawnLego8 (2)",
+      "mesh": "lawnLego8.001_87.obj",
+      "texture": "lawnWarsLego-graycastle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        -0.27369, -0.23888, -0.08153, 0.0, -0.19924, 0.13063, 0.2861, 0.0,
+        -0.15496, 0.25395, -0.22386, 0.0, -105.11623, 15.77086, -42.09323, 1.0
+      ]
+    },
+    {
+      "name": "lawnCrayonSingle (4)",
+      "mesh": "lawnCrayonBlue_56.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        0.69675, -15.02566, 2.19224, 0.0, 9.14427, -1.16632, -10.90029, 0.0,
+        10.94296, 1.81841, 8.9855, 0.0, -94.81245, 14.86945, -43.68071, 1.0
+      ]
+    },
+    {
+      "name": "lawnGroundPatch (2)",
+      "mesh": "lawnGroundPatch_86.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        -0.14052, 0.0, 0.96716, 0.0, 0.0, 0.97732, -0.0, 0.0, -0.96716, 0.0,
+        -0.14052, 0.0, 38.83443, 11.76, -18.82745, 1.0
+      ]
+    },
+    {
+      "name": "lawnFlowersA (1)",
+      "mesh": "lawnFlower.001_65.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        0.56752, 0.0948, 3.31637, 0.0, -3.14937, 1.07355, 0.50826, 0.0,
+        -1.04343, -3.18871, 0.26971, 0.0, 123.82348, 87.41557, -28.4231, 1.0
+      ]
+    },
+    {
+      "name": "lawnLegoArch (2)",
+      "mesh": "lawnLegoWallTop.017_100.obj",
+      "texture": "lawnWarsLego-graycastle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        0.33152, 0.0, 0.29766, 0.0, -0.0, 0.44554, 0.0, 0.0, -0.29766, -0.0,
+        0.33152, 0.0, -153.9029, 50.41423, -113.7025, 1.0
+      ]
+    },
+    {
+      "name": "ladyBugs (1)",
+      "mesh": "ladyBugs_69.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        137.32515, 144.44566, -6.73631, 0.0, -120.89913, 109.59336, -114.63342,
+        0.0, -79.33049, 83.02332, 163.03964, 0.0, -94.13976, 76.03634,
+        -119.70828, 1.0
+      ]
+    },
+    {
+      "name": "picketFence (3)",
+      "mesh": "fenceRack2_70.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        -0.0, 2e-5, -644.37024, 0.0, -644.3703, 0.00181, -6e-5, 0.0, 0.00186,
+        644.3703, -4e-5, 0.0, 251.0, 7.00006, 95.0, 1.0
+      ]
+    },
+    {
+      "name": "lawnFlowersA (2)",
+      "mesh": "lawnFlower.001_65.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -0.69601, -0.04134, -2.98813, 0.0, 2.84568, 0.92771, -0.67566, 0.0,
+        0.91254, -2.9245, -0.17209, 0.0, -169.84195, 64.1, -19.95229, 1.0
+      ]
+    },
+    {
+      "name": "lawnLegoWall2",
+      "mesh": "lawnLegoWall_98.obj",
+      "texture": "lawnWarsLego-graycastle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        0.36513, 0.01788, -0.03675, 0.0, -0.01786, 0.39774, 0.01608, 0.0,
+        0.03744, -0.0131, 0.36568, 0.0, -106.83455, 19.76819, -50.85428, 1.0
+      ]
+    },
+    {
+      "name": "lawnLegoArch",
+      "mesh": "lawnLegoWallTop.017_100.obj",
+      "texture": "lawnWarsLego-graycastle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        0.32758, 0.0, 0.30198, 0.0, -0.0, 0.44554, 0.0, 0.0, -0.30198, -0.0,
+        0.32758, 0.0, -159.31403, 50.41423, -118.16627, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft (2)",
+      "mesh": "LawnWarsGrassTuft_73.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        0.1081, -0.00346, 0.18191, 0.0, 0.0206, 1.05356, 0.00782, 0.0, -0.44643,
+        0.00676, 0.26541, 0.0, -71.76, 14.95, -74.99, 1.0
+      ]
+    },
+    {
+      "name": "lawnSquareStones",
+      "mesh": "Cylinder.001_57.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -0.98863, 0.0, 3.59784, 0.0, -0.0, 2.53891, -0.0, 0.0, -3.59784, -0.0,
+        -0.98863, 0.0, 37.24001, 13.66, -17.33702, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft (3)",
+      "mesh": "LawnWarsGrassTuft_73.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -0.01472, 0.03976, 0.40266, 0.0, 0.00295, 0.6769, -0.06673, 0.0,
+        -0.37392, 0.00028, -0.0137, 0.0, -97.21649, 16.83, -126.52332, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesF (1)",
+      "mesh": "GrassBladesF_102.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        68.32316, -116.55762, -39.96749, 0.0, -74.37803, 6.51603, -146.14969,
+        0.0, 122.75382, 91.97059, -58.37101, 0.0, -169.08627, 63.09524,
+        -63.60206, 1.0
+      ]
+    },
+    {
+      "name": "lawnHosePipe",
+      "mesh": "lawnHosePipe_54.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        443.9325, -419.19043, 764.71114, 0.0, -633.22445, -744.94677, -40.75477,
+        0.0, 599.60858, -476.35436, -609.20906, 0.0, -129.60001, 59.21, 70.7,
+        1.0
+      ]
+    },
+    {
+      "name": "DinoIslandNewRock2 (3)",
+      "mesh": "LawnWarsRock_84.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        0.03879, 0.0, -0.06764, 0.0, 0.0, 0.11255, 0.0, 0.0, -0.03303, 0.0,
+        -0.01894, 0.0, -1.5, 14.0, 12.49629, 1.0
+      ]
+    },
+    {
+      "name": "lawnCrayonSingle (3)",
+      "mesh": "lawnCrayonPink_68.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        -12.49644, 0.0, 14.89619, 0.0, 0.0, 17.52948, 0.0, 0.0, 13.42967, 0.0,
+        11.26617, 0.0, -80.53986, 15.59587, -44.46276, 1.0
+      ]
+    },
+    {
+      "name": "ladyBugs (3)",
+      "mesh": "ladyBugs_69.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        290.02045, -22.51558, 79.88139, 0.0, -82.50906, -109.55902, 268.67996,
+        0.0, 8.95786, -280.16016, -111.48941, 0.0, 75.12578, 86.21232, 112.6082,
+        1.0
+      ]
+    },
+    {
+      "name": "lawnLego8 (1)",
+      "mesh": "lawnLego8_92.obj",
+      "texture": "lawnWarsLego-graycastle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        0.14339, -0.23267, 0.25282, 0.0, -0.19065, 0.17403, 0.26829, 0.0,
+        -0.28584, -0.23279, -0.05212, 0.0, -106.20017, 24.85002, -43.34947, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesF (2)",
+      "mesh": "GrassBladesF_102.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -131.53487, -135.85522, 45.29847, 0.0, 66.42201, 7.84394, 216.39696,
+        0.0, -153.01768, 161.85595, 41.10108, 0.0, 111.20175, 97.59993,
+        19.22976, 1.0
+      ]
+    },
+    {
+      "name": "lawnSquareStones (7)",
+      "mesh": "lawnWallStones_58.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -2.018, 0.92643, -4.69687, 0.0, -11.97849, -0.03873, 5.13891, 0.0,
+        0.35129, 5.11201, 0.85738, 0.0, 75.57001, 37.0, -99.08586, 1.0
+      ]
+    },
+    {
+      "name": "lawnLegoWallTop (1)",
+      "mesh": "lawnLegoWallTop.016_106.obj",
+      "texture": "lawnWarsLego-graycastle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        0.36883, -0.0, 0.32637, 0.0, 0.0, 0.4925, -0.0, 0.0, -0.28877, 0.0,
+        0.32635, 0.0, -146.32378, 55.45257, -120.99643, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft (1)",
+      "mesh": "LawnWarsGrassTuft_73.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -0.25743, 0.08482, -0.17677, 0.0, 0.27107, 1.02034, 0.09481, 0.0,
+        0.27949, -0.03488, -0.42375, 0.0, -88.19, 12.91, -40.33, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft3 (4)",
+      "mesh": "LawnWarsGrassTuft2_91.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        0.2229, -0.01587, -0.10655, 0.0, 0.0497, 0.73313, -0.00522, 0.0,
+        0.21633, -0.01143, 0.45426, 0.0, -19.94, 13.2, -45.04, 1.0
+      ]
+    },
+    {
+      "name": "picketFence (6)",
+      "mesh": "fenceRack2_70.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        644.37024, 0.0, 0.0, 0.0, 0.0, -9e-5, -644.37026, 0.0, 0.0, 644.37026,
+        -9e-5, 0.0, -289.31961, 7.00006, -73.6856, 1.0
+      ]
+    },
+    {
+      "name": "picketFence (7)",
+      "mesh": "fenceRack2_70.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        644.37024, 0.0, 0.0, 0.0, 0.0, -9e-5, -644.37026, 0.0, 0.0, 644.37026,
+        -9e-5, 0.0, -297.59018, 7.00006, 111.52982, 1.0
+      ]
+    },
+    {
+      "name": "lawnCrayonSingle (5)",
+      "mesh": "lawnCrayonOrange_67.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        17.8739, 0.0, -0.67609, 0.0, 0.0, 14.27565, 0.0, 0.0, 0.5396, 0.0,
+        14.26545, 0.0, -88.52011, 15.92884, -40.06718, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft (8)",
+      "mesh": "LawnWarsGrassTuft_73.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        0.2658, 0.09017, 0.2502, 0.0, -0.38066, 0.76032, 0.13039, 0.0, -0.32624,
+        -0.23744, 0.43214, 0.0, -9.19, 19.28, -85.21999, 1.0
+      ]
+    },
+    {
+      "name": "basicCube",
+      "mesh": "basicCube_72.obj",
+      "texture": "Char_genericBody_lightBrown.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        10.5216, 0.0, -11.26491, 0.0, 0.0, 11.29394, 0.0, 0.0, 0.73081, 0.0,
+        0.68258, 0.0, -166.11, 42.5, -124.39, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesE (4)",
+      "mesh": "GrassBladesE_79.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        181.4202, 28.90336, 240.69449, 0.0, 241.38428, 6.27208, -182.69329, 0.0,
+        -22.42505, 301.34339, -19.2837, 0.0, -158.73033, 102.42828, -189.11809,
+        1.0
+      ]
+    },
+    {
+      "name": "grassBladesE (1)",
+      "mesh": "GrassBladesE_79.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -251.74771, -140.38588, 92.72248, 0.0, 100.98896, 7.37538, 285.3584,
+        0.0, -134.5618, 268.17894, 40.69036, 0.0, 117.39661, 100.60627,
+        38.54315, 1.0
+      ]
+    },
+    {
+      "name": "lawnGroundGrassRim",
+      "mesh": "lawnGroundGrass_62.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0,
+        -35.1, 13.59889, -23.6, 1.0
+      ]
+    },
+    {
+      "name": "lawnGroundRobot",
+      "mesh": "lawnGroundPlaneRobot_95.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0,
+        -35.1, 7.8, -23.6, 1.0
+      ]
+    },
+    {
+      "name": "DinoIslandNewRock2 (2)",
+      "mesh": "LawnWarsRock_84.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        -0.07269, -0.0, 0.12675, 0.0, 0.0, 0.11117, 0.0, 0.0, -0.06174, 0.0,
+        -0.0354, 0.0, -2.49121, 14.376, 14.37834, 1.0
+      ]
+    },
+    {
+      "name": "lawnSpade",
+      "mesh": "lawnSpade2_77.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        773.12858, 208.44748, -1594.13887, 0.0, 2332.74509, 98.24967,
+        1144.18657, 0.0, 151.96607, -1770.4414, -157.79993, 0.0, -41.6, 66.2,
+        120.8, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesC (7)",
+      "mesh": "GrassBladesD_66.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -295.6106, 37.0654, -225.22537, 0.0, -241.72753, -31.7848, 312.039, 0.0,
+        7.64368, 254.41027, 31.83596, 0.0, -183.16946, 96.53347, -167.30083, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesE",
+      "mesh": "GrassBladesE_79.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        37.11849, -80.733, -289.45977, 0.0, -297.54902, -50.69915, -24.01537,
+        0.0, -42.0637, 287.39226, -85.55036, 0.0, 3.15604, 74.7336, 107.05106,
+        1.0
+      ]
+    },
+    {
+      "name": "lawnLegoTower2 (5)",
+      "mesh": "lawnLegoTower.003_64.obj",
+      "texture": "lawnWarsLego-graycastle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        6.82681, 0.0, 0.0, 0.0, 0.0, 6.82681, 0.0, 0.0, 0.0, 0.0, 6.82681, 0.0,
+        -156.43503, 24.60028, -156.3426, 1.0
+      ]
+    },
+    {
+      "name": "lawnGameboyBits",
+      "mesh": "gameBoyBits_85.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0,
+        -35.01, 13.59889, -23.6, 1.0
+      ]
+    },
+    {
+      "name": "DinoIslandNewRock2 (4)",
+      "mesh": "LawnWarsRock_84.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        -0.13944, 0.0, -0.09009, 0.0, 0.0, 0.16591, -0.0, 0.0, -0.02904, 0.0,
+        0.04495, 0.0, -9.39, 14.38, -36.93, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft",
+      "mesh": "LawnWarsGrassTuft_73.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -0.10821, -0.17244, -0.62812, 0.0, 0.61576, 1.64151, -0.55672, 0.0,
+        0.96343, -0.38211, -0.06108, 0.0, -40.8, 20.3, 89.3, 1.0
+      ]
+    },
+    {
+      "name": "lawnFlower (2)",
+      "mesh": "lawnFlower_93.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        28.31282, 5.69821, -154.3781, 0.0, -154.39673, -4.20758, -28.47155, 0.0,
+        -5.16881, 156.89655, 4.84321, 0.0, -114.78238, 70.66803, 79.4753, 1.0
+      ]
+    },
+    {
+      "name": "lawnGroundPatch (1)",
+      "mesh": "lawnGroundPatch_86.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": true,
+      "matrix": [
+        -0.7286, 0.0, -0.15038, 0.0, 0.0, 0.74395, -0.0, 0.0, 0.15038, -0.0,
+        -0.7286, 0.0, -66.67578, 12.22, -18.53702, 1.0
+      ]
+    },
+    {
+      "name": "grassBladesC (2)",
+      "mesh": "GrassBladesD_66.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -159.09496, 0.67289, 55.35074, 0.0, 75.09671, -12.14277, 215.99849, 0.0,
+        3.9357, 185.46226, 9.05775, 0.0, 100.81624, 76.28231, -86.08293, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft (4)",
+      "mesh": "LawnWarsGrassTuft_73.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        0.01548, 0.03129, 0.34054, 0.0, -0.3671, 0.73013, -0.05039, 0.0,
+        -0.48052, -0.23858, 0.04376, 0.0, -8.6017, 19.52784, -125.25, 1.0
+      ]
+    },
+    {
+      "name": "DinoGrassTuft (5)",
+      "mesh": "LawnWarsGrassTuft_73.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -0.0003, -0.07031, 0.36937, 0.0, 0.00366, 0.84504, 0.16086, 0.0,
+        -0.59123, 0.00256, 0.0, 0.0, 40.79, 22.57, -122.03999, 1.0
+      ]
+    },
+    {
+      "name": "lawnSquareStones (1)",
+      "mesh": "Cylinder.001_57.obj",
+      "texture": "lawnWarsTexture.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        -0.70663, 0.0, -4.05526, 0.0, 0.0, 5.47641, 0.0, 0.0, 4.05526, 0.0,
+        -0.70663, 0.0, 46.73036, 22.1, -101.88313, 1.0
+      ]
+    },
+    {
+      "name": "Cube",
+      "mesh": "Cube_10202.obj",
+      "texture": null,
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        5.08, 0.0, 0.0, 0.0, 0.0, 2.66, 0.0, 0.0, 0.0, 0.0, 8.15, 0.0, 2.09,
+        5.77, 0.47, 1.0
+      ]
+    },
+    {
+      "name": "Cube",
+      "mesh": "Cube_10202.obj",
+      "texture": null,
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": false,
+      "collider": false,
+      "matrix": [
+        2.67058, 0.0, 0.0, 0.0, 0.0, 2.07222, 0.0, 0.0, 0.0, 0.0, 1.8972, 0.0,
+        2.09, 8.7226, -1.0948, 1.0
+      ]
+    },
+    {
+      "name": "lawnWaterPuddle",
+      "mesh": "waterPlaneLawn_55.obj",
+      "texture": "lawnwarsPuddle.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": true,
+      "collider": false,
+      "matrix": [
+        8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0,
+        -35.1, 13.59889, -23.6, 1.0
+      ]
+    },
+    {
+      "name": "lawnWaterRipple (2)",
+      "mesh": "waterRippleLawn.002_104.obj",
+      "texture": "waterfallTextureTransparent_1.png",
+      "color": [1.0, 1.0, 1.0, 1.0],
+      "transparent": true,
+      "collider": false,
+      "matrix": [
+        8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, 0.0,
+        -35.1, 13.64, -23.6, 1.0
+      ]
+    }
+  ],
+  "meshColliders": [
+    {
+      "name": "lawnLegoArch (2)",
+      "mesh": "lawnWarsArchCollider_59.obj",
+      "matrix": [
+        0.33152, 0.0, 0.29766, 0.0, -0.0, 0.44554, 0.0, 0.0, -0.29766, -0.0,
+        0.33152, 0.0, -153.9029, 50.41423, -113.7025, 1.0
+      ]
+    },
+    {
+      "name": "lawnGrounCastleWall3",
+      "mesh": "lawnGroundCastle3Collider_90.obj",
+      "matrix": [
+        8.35823, 0.0, 0.0, 0.0, 0.0, 8.35823, -0.0, 0.0, 0.0, 0.0, 8.35823, 0.0,
+        7.7, 16.07, -72.77, 1.0
+      ]
+    },
+    {
+      "name": "lawnGrounCastleTowerA",
+      "mesh": "lawnGroundCastle2.001_60.obj",
+      "matrix": [
+        8.6421, 0.0, 0.0, 0.0, 0.0, 8.6421, -0.0, 0.0, 0.0, 0.0, 8.6421, 0.0,
+        -35.1, 13.42605, -23.6, 1.0
+      ]
+    }
+  ],
+  "boxColliders": [
+    {
+      "name": "lawnGroundRobotCollider",
+      "center": [-0.0, 0.0, 0.0],
+      "size": [36.21, 30.0, 10.0],
+      "matrix": [
+        0.99586, 0.07065, 0.05719, 0.0, -0.08652, 0.92963, 0.35819, 0.0,
+        -0.02786, -0.36165, 0.9319, 0.0, 26.99, 47.46, -124.4, 1.0
+      ]
+    },
+    {
+      "name": "PortcullisCollider",
+      "center": [-1.204, -0.0, -0.0],
+      "size": [8.984, 1.0, 1.0],
+      "matrix": [
+        0.3302, 0.0, 0.29912, 0.0, -0.0, 19.42257, 0.0, 0.0, -16.93783, -1e-5,
+        18.69756, 0.0, -156.35001, 36.3353, -115.87001, 1.0
+      ]
+    },
+    {
+      "name": "OutOfBounds",
+      "center": [-0.0, 0.0, 0.0],
+      "size": [1094.0, 50.0, 1138.0],
+      "matrix": [
+        1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 58.01526,
+        -33.2, 13.68282, 1.0
+      ]
+    },
+    {
+      "name": "castleGateCollider",
+      "center": [-0.0, 0.0, 0.0],
+      "size": [1.0, 1.0, 1.0],
+      "matrix": [
+        5.30072, 0.0, 4.98247, 0.0, 0.0, 113.08247, 0.0, 0.0, -72.90056, 0.0,
+        77.55691, 0.0, -156.60001, 80.9, -120.0, 1.0
+      ]
+    },
+    {
+      "name": "Cube",
+      "center": [-0.0, 0.0, 0.0],
+      "size": [1.0, 1.0, 1.0],
+      "matrix": [
+        5.08, 0.0, 0.0, 0.0, 0.0, 2.66, 0.0, 0.0, 0.0, 0.0, 8.15, 0.0, 2.09,
+        5.77, 0.47, 1.0
+      ]
+    },
+    {
+      "name": "Cube",
+      "center": [-0.0, 0.0, 0.0],
+      "size": [1.0, 1.0, 1.0],
+      "matrix": [
+        2.67058, 0.0, 0.0, 0.0, 0.0, 2.07222, 0.0, 0.0, 0.0, 0.0, 1.8972, 0.0,
+        2.09, 8.7226, -1.0948, 1.0
+      ]
+    }
+  ],
+  "assets": {
+    "crate": {
+      "mesh": "collectableBoostDef_-7085541502395324039.obj",
+      "texture": "powerUpBoxTexture.png"
+    },
+    "nukeBullet": {
+      "mesh": "Cylinder_-7820139106061712768.obj",
+      "texture": "Topper-nuke-Grey.png"
+    },
+    "lobBomb": {
+      "mesh": "LobBomb_323.obj",
+      "texture": "topper-lobgrenuke-skin1.png"
+    },
+    "sentryBarrel": {
+      "mesh": "lobSentryBarrel_347.obj",
+      "texture": "EnemyLobSentryTexture.png"
+    },
+    "wheel": {
+      "mesh": "kartWheel01_slicks_279.obj",
+      "texture": "greyWheel.png"
+    },
+    "minigun": {
+      "mesh": "minigun_360.obj",
+      "texture": "MinigunTexture.png"
+    },
+    "gunGrenade": {
+      "mesh": "GunGrenade_271.obj",
+      "texture": "GunTexture.png"
+    },
+    "snowballGun": {
+      "mesh": "SnowballLauncher_335.obj",
+      "texture": "Snowballs.png"
+    },
+    "mine": {
+      "mesh": "MineFriendly_307.obj",
+      "texture": "MobileDiffuceWorldColours.png"
+    },
+    "kartBody": {
+      "mesh": "kartMeshSkin0_329.obj",
+      "texture": "baseTexture.png"
+    },
+    "snowball": {
+      "mesh": "Snowball_345.obj",
+      "texture": "Snowballs.png"
+    },
+    "sentryBody": {
+      "mesh": "lobSentryBody_287.obj",
+      "texture": "LobSentryTexture.png"
+    },
+    "rocket": {
+      "mesh": "Rocket_318.obj",
+      "texture": "MobileDiffuceWorldColours.png"
+    },
+    "nukeGun": {
+      "mesh": "Cylinder.001_252.obj",
+      "texture": "NukeTexture.png"
+    },
+    "gunRocket": {
+      "mesh": "GunRocket_256.obj",
+      "texture": "GunRocketTexture.png"
+    },
+    "cannonball": {
+      "mesh": "Cannonball_359.obj",
+      "texture": "MobileDiffuceWorldColours.png"
+    },
+    "gunSmall": {
+      "mesh": "Cube_262.obj",
+      "texture": "GunSmallTexture.png"
+    }
+  }
+}
